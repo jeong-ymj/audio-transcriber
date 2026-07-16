@@ -1,0 +1,28 @@
+# Secret environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated output files
+outputs/*
+!outputs/.gitkeep
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local test audio and logs
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.flac
+*.amr
+*.log
